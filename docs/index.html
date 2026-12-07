@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antonio Miglio – Claude Certification Study Guides (CCAO-F, CCDV-F, CCDV-P, CCAR-F, CCAR-P)</title>
+<meta name="description" content="Free study guides by Antonio Miglio for all five Anthropic Claude certifications: CCAO-F, CCDV-F, CCDV-P, CCAR-F and CCAR-P. 390 original practice questions with explained answers, updated for the 7 December 2026 exams.">
+<meta name="author" content="Antonio Miglio">
+<meta name="keywords" content="Claude certification, Anthropic certification, Claude Certified Associate, Claude Certified Developer, Claude Certified Architect, CCAO-F, CCDV-F, CCDV-P, CCAR-F, CCAR-P, study guide, mock exam, practice questions, Antonio Miglio">
+<link rel="canonical" href="https://antoniomiglio.github.io/claude-certifications-study-guides-2026/">
+<!-- GOOGLE_SITE_VERIFICATION -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Antonio Miglio – Claude Certification Study Guides">
+<meta property="og:description" content="Free study guides for all five Claude certifications. 390 original practice questions, updated for the 7 December 2026 exams.">
+<meta property="og:url" content="https://antoniomiglio.github.io/claude-certifications-study-guides-2026/">
+<meta property="og:image" content="https://antoniomiglio.github.io/claude-certifications-study-guides-2026/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#antonio",
+      "name": "Antonio Miglio",
+      "jobTitle": "AI & Enterprise Architect",
+      "address": {"@type": "PostalAddress", "addressLocality": "Milan", "addressCountry": "IT"},
+      "sameAs": ["https://www.linkedin.com/in/antonio-miglio/", "https://github.com/AntonioMiglio"]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Claude Certification Study Guides",
+      "author": {"@id": "#antonio"},
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "item": {"@type": "LearningResource", "name": "Claude Certified Associate – Foundations (CCAO-F) Study Guide", "author": {"@id": "#antonio"}, "isAccessibleForFree": true, "learningResourceType": "Study guide", "url": "https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCAO-F"}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "LearningResource", "name": "Claude Certified Developer – Foundations (CCDV-F) Study Guide", "author": {"@id": "#antonio"}, "isAccessibleForFree": true, "learningResourceType": "Study guide", "url": "https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCDV-F"}},
+        {"@type": "ListItem", "position": 3, "item": {"@type": "LearningResource", "name": "Claude Certified Developer – Professional (CCDV-P) Study Guide", "author": {"@id": "#antonio"}, "isAccessibleForFree": true, "learningResourceType": "Study guide", "url": "https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCDV-P"}},
+        {"@type": "ListItem", "position": 4, "item": {"@type": "LearningResource", "name": "Claude Certified Architect – Foundations (CCAR-F) Study Guide", "author": {"@id": "#antonio"}, "isAccessibleForFree": true, "learningResourceType": "Study guide", "url": "https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCAR-F"}},
+        {"@type": "ListItem", "position": 5, "item": {"@type": "LearningResource", "name": "Claude Certified Architect – Professional (CCAR-P) Study Guide", "author": {"@id": "#antonio"}, "isAccessibleForFree": true, "learningResourceType": "Study guide", "url": "https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCAR-P"}}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Are these real Claude certification exam questions?", "acceptedAnswer": {"@type": "Answer", "text": "No. Exam content is confidential and covered by an NDA. Every question is original, written from each exam's public guide and blueprint objectives."}},
+        {"@type": "Question", "name": "Are the study guides free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All five PDF guides are free to download and are licensed under CC BY 4.0."}},
+        {"@type": "Question", "name": "What changed in the Claude certification exams on 7 December 2026?", "acceptedAnswer": {"@type": "Answer", "text": "CCAO-F, CCDV-F and CCAR-P moved to exam guide v1.1: 70 items (60 scored), some with more than one correct answer, and new domain weights. CCAO-F went from seven to six domains. CCAR-F and CCDV-P are unchanged."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root { --navy:#1F3864; --navy-d:#14284a; --clay:#C55A3A; --cream:#FBE3D6; --ink:#1d2433; --muted:#5b6475; --line:#e3e6ec; --bg:#f7f7f9; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  a { color:var(--clay); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { background:var(--navy); color:#fff; padding:56px 0 64px; position:relative; overflow:hidden; }
+  header::after { content:"UPDATED · 7 DEC 2026"; position:absolute; top:46px; right:-74px; width:300px; text-align:center; transform:rotate(45deg); background:var(--clay); color:var(--cream); font-weight:800; font-size:12px; letter-spacing:.12em; padding:8px 0; border:2px solid var(--navy-d); }
+  .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:13px; color:var(--cream); opacity:.85; margin:0 0 10px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.12; margin:0 0 16px; letter-spacing:-.01em; }
+  .lead { font-size:18px; max-width:640px; color:#dfe6f3; margin:0 0 28px; }
+  .stats { display:flex; flex-wrap:wrap; gap:12px; margin:0; padding:0; list-style:none; }
+  .stats li { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:10px; padding:10px 16px; font-size:14px; }
+  .stats b { display:block; font-size:22px; color:#fff; }
+  .cta { display:inline-block; margin-top:28px; background:var(--clay); color:#fff; text-decoration:none; font-weight:700; padding:12px 22px; border-radius:10px; box-shadow:4px 4px 0 var(--navy-d); }
+  main { padding:48px 0 24px; }
+  h2 { font-size:26px; margin:40px 0 16px; color:var(--navy); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; display:flex; flex-direction:column; }
+  .tag { align-self:flex-start; font-size:12px; font-weight:700; letter-spacing:.08em; padding:3px 10px; border-radius:20px; margin-bottom:10px; }
+  .tag.up { background:#fde8de; color:#9a3d22; }
+  .tag.same { background:#e8edf6; color:var(--navy); }
+  .card h3 { margin:0 0 4px; font-size:19px; line-height:1.3; }
+  .code { font-family:ui-monospace,Menlo,Consolas,monospace; color:var(--muted); font-size:14px; margin:0 0 12px; }
+  .meta { font-size:14px; color:var(--muted); margin:0 0 14px; }
+  .card p.desc { font-size:15px; margin:0 0 18px; flex:1; }
+  .links { display:flex; gap:14px; font-size:15px; font-weight:600; }
+  .changes li, .inside li { margin-bottom:8px; }
+  .faq details { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin-bottom:10px; }
+  .faq summary { font-weight:700; cursor:pointer; }
+  .author { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; margin-top:40px; }
+  footer { color:var(--muted); font-size:13px; padding:28px 0 40px; text-align:center; }
+  @media (max-width:600px) { header::after { display:none; } header { padding:40px 0 48px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Free study guides · Anthropic Claude certifications</p>
+    <h1>Antonio Miglio – Claude Certification Study Guides</h1>
+    <p class="lead">Original, free study guides for all five Anthropic Claude certifications — CCAO-F, CCDV-F, CCDV-P, CCAR-F and CCAR-P — updated for the exams in force from 7 December 2026.</p>
+    <ul class="stats">
+      <li><b>5</b>certifications</li>
+      <li><b>390</b>practice questions</li>
+      <li><b>224</b>pages</li>
+      <li><b>CC BY 4.0</b>free to share</li>
+    </ul>
+    <a class="cta" href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026">View on GitHub →</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>The five guides</h2>
+  <div class="grid">
+    <article class="card">
+      <span class="tag up">UPDATED · EXAM GUIDE v1.1</span>
+      <h3>Claude Certified Associate – Foundations</h3>
+      <p class="code">CCAO-F</p>
+      <p class="meta">6 domains · 80 questions · 45 pages</p>
+      <p class="desc">Prompting, output evaluation, model and context selection, workflow design, configuration and responsible use of Claude.</p>
+      <div class="links"><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/raw/main/CCAO-F/Claude%20Certified%20Associate%20-%20Foundations%20Study%20Guide%20%28CCAO-F%29.pdf">Download PDF</a><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCAO-F">Details</a></div>
+    </article>
+    <article class="card">
+      <span class="tag up">UPDATED · EXAM GUIDE v1.1</span>
+      <h3>Claude Certified Developer – Foundations</h3>
+      <p class="code">CCDV-F</p>
+      <p class="meta">8 domains · 80 questions · 48 pages</p>
+      <p class="desc">Agents and workflows, application integration, Claude Code, evals and testing, prompt and context engineering, tools and MCP.</p>
+      <div class="links"><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/raw/main/CCDV-F/Claude%20Certified%20Developer%20-%20Foundations%20Study%20Guide%20%28CCDV-F%29.pdf">Download PDF</a><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCDV-F">Details</a></div>
+    </article>
+    <article class="card">
+      <span class="tag same">VERIFIED · 7 DEC 2026</span>
+      <h3>Claude Certified Developer – Professional</h3>
+      <p class="code">CCDV-P</p>
+      <p class="meta">8 domains · 75 questions · 42 pages</p>
+      <p class="desc">Running Claude systems in production: reliability, agent orchestration, observability, eval engineering, guardrails, cost and latency.</p>
+      <div class="links"><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/raw/main/CCDV-P/Claude%20Certified%20Developer%20-%20Professional%20Study%20Guide%20%28CCDV-P%29.pdf">Download PDF</a><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCDV-P">Details</a></div>
+    </article>
+    <article class="card">
+      <span class="tag same">VERIFIED · 7 DEC 2026</span>
+      <h3>Claude Certified Architect – Foundations</h3>
+      <p class="code">CCAR-F</p>
+      <p class="meta">5 domains · 75 questions · 39 pages</p>
+      <p class="desc">Agentic architecture and orchestration, tool design and MCP, Claude Code workflows, structured output and context management.</p>
+      <div class="links"><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/raw/main/CCAR-F/Claude%20Certified%20Architect%20-%20Foundations%20Study%20Guide%20%28CCAR-F%29.pdf">Download PDF</a><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCAR-F">Details</a></div>
+    </article>
+    <article class="card">
+      <span class="tag up">UPDATED · EXAM GUIDE v1.1</span>
+      <h3>Claude Certified Architect – Professional</h3>
+      <p class="code">CCAR-P</p>
+      <p class="meta">7 domains · 80 questions · 50 pages</p>
+      <p class="desc">Solution design, integration, evaluation and optimization, governance and risk, stakeholder communication and operational enablement.</p>
+      <div class="links"><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/raw/main/CCAR-P/Claude%20Certified%20Architect%20-%20Professional%20Study%20Guide%20%28CCAR-P%29.pdf">Download PDF</a><a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/tree/main/CCAR-P">Details</a></div>
+    </article>
+  </div>
+
+  <h2>What changed on 7 December 2026</h2>
+  <ul class="changes">
+    <li><b>CCAO-F</b> — 70 items (60 scored), six domains instead of seven, new weights.</li>
+    <li><b>CCDV-F</b> — from 53 single-answer questions to 70 items (60 scored), some with more than one correct answer. Applications &amp; Integration drops from 33% to 20%; Eval, Testing &amp; Debugging rises to 10% and Claude Code to 8%.</li>
+    <li><b>CCAR-P</b> — exam guide v1.1: 70 items (60 scored), seven domains led by Integration (21%).</li>
+    <li><b>CCAR-F and CCDV-P</b> — exams unchanged; guides re-checked.</li>
+  </ul>
+
+  <h2>What every guide contains</h2>
+  <ul class="inside">
+    <li><b>Foundations</b> — key concepts for each domain, with the official blueprint weights.</li>
+    <li><b>Compact guide</b> — the principles to review right before the exam.</li>
+    <li><b>Mock exam</b> — original questions in the same proportions as the real blueprint, plus bonus questions.</li>
+    <li><b>Answers and explanations</b> — why the right answer is right and why the others don't hold up. Answer letters and option lengths are balanced, so nothing can be guessed from the layout.</li>
+  </ul>
+
+  <h2>FAQ</h2>
+  <div class="faq">
+    <details><summary>Are these real Claude certification exam questions?</summary><p>No. Exam content is confidential and covered by an NDA. Every question is original, written from each exam's public guide and blueprint objectives.</p></details>
+    <details><summary>Are the study guides free?</summary><p>Yes. All five PDF guides are free to download and licensed under <a href="https://github.com/AntonioMiglio/claude-certifications-study-guides-2026/blob/main/LICENSE">CC BY 4.0</a>: share and adapt them, crediting Antonio Miglio.</p></details>
+    <details><summary>Are these guides official Anthropic material?</summary><p>No. They are independent study material written by Antonio Miglio and are not affiliated with or endorsed by Anthropic.</p></details>
+  </div>
+
+  <section class="author">
+    <h2 style="margin-top:0">About the author</h2>
+    <p><b>Antonio Miglio</b> is an AI &amp; Enterprise Architect based in Milan, working with insurance and banking clients on AI strategy, AI governance and cloud architecture. He is Claude-certified and wrote these guides from his own exam preparation.</p>
+    <p><a href="https://www.linkedin.com/in/antonio-miglio/">Connect on LinkedIn</a> · <a href="https://github.com/AntonioMiglio">GitHub</a></p>
+  </section>
+</main>
+<footer>© 2026 Antonio Miglio · Claude Certification Study Guides · Licensed CC BY 4.0 · Not affiliated with Anthropic</footer>
+</body>
+</html>

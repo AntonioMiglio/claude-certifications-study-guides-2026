@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antoniomiglio.github.io/claude-certifications-study-guides-2026/sitemap.xml

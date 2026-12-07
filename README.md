@@ -14,6 +14,8 @@ Free, original study guides by **Antonio Miglio** for all five of Anthropic's Cl
 - [**Claude Certified Architect – Foundations (CCAR-F)**](./CCAR-F)
 - [**Claude Certified Architect – Professional (CCAR-P)**](./CCAR-P)
 
+🌐 **Website:** [antoniomiglio.github.io/claude-certifications-study-guides-2026](https://antoniomiglio.github.io/claude-certifications-study-guides-2026/)
+
 Each guide follows the same structure: domain concepts, a compact principles review, an original mock exam, and fully explained answers.
 
 ---
