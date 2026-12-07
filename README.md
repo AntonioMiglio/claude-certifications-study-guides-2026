@@ -1,4 +1,4 @@
-# Claude Certification Guides
+# Antonio Miglio – Claude Certification Study Guides
 
 ![Certifications](https://img.shields.io/badge/Certifications-5-1F3864?style=flat-square)
 ![Questions](https://img.shields.io/badge/Practice_Questions-390-4ade80?style=flat-square)
@@ -6,7 +6,15 @@
 ![License](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat-square)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio_Miglio-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://it.linkedin.com/in/antonio-miglio)
 
-Free, original study guides for all five of Anthropic's Claude certifications — built from my own preparation and successful passes. Each guide follows the same structure: domain concepts, a compact principles review, an original mock exam, and fully explained answers.
+Free, original study guides by **Antonio Miglio** for all five of Anthropic's Claude certifications — built from my own preparation and successful passes:
+
+- [**Claude Certified Associate – Foundations (CCAO-F)**](./CCAO-F)
+- [**Claude Certified Developer – Foundations (CCDV-F)**](./CCDV-F)
+- [**Claude Certified Developer – Professional (CCDV-P)**](./CCDV-P)
+- [**Claude Certified Architect – Foundations (CCAR-F)**](./CCAR-F)
+- [**Claude Certified Architect – Professional (CCAR-P)**](./CCAR-P)
+
+Each guide follows the same structure: domain concepts, a compact principles review, an original mock exam, and fully explained answers.
 
 ---
 
@@ -51,7 +59,7 @@ These guides are licensed under [CC BY 4.0](./LICENSE): you're free to share and
 
 ## Author
 
-**Antonio Miglio** — AI & Enterprise Architect
+**Antonio Miglio** — AI & Enterprise Architect, author of the Claude Certification Study Guides (CCAO-F, CCDV-F, CCDV-P, CCAR-F, CCAR-P)
 
 🔗 [Connect with me on LinkedIn](https://it.linkedin.com/in/antonio-miglio) — feedback, corrections and suggestions on the guides are welcome.
 
