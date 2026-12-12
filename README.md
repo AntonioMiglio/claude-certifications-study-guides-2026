@@ -16,6 +16,8 @@ Free, original study guides by **Antonio Miglio** for all five of Anthropic's Cl
 
 🌐 **Website:** [antoniomiglio.github.io/claude-certifications-study-guides-2026](https://antoniomiglio.github.io/claude-certifications-study-guides-2026/)
 
+📚 **All guides, with a page per certification:** [antoniomiglio.com/en/certificazioni/claude](https://antoniomiglio.com/en/certificazioni/claude/) · [versione italiana](https://antoniomiglio.com/certificazioni/claude/)
+
 Each guide follows the same structure: domain concepts, a compact principles review, an original mock exam, and fully explained answers.
 
 ---

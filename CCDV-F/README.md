@@ -9,7 +9,7 @@ Complete, original study guide for Anthropic's **Claude Certified Developer – 
 
 > **Updated for exam guide v1.1** — exams taken from 7 December 2026: 70 items (60 scored), new domain weights. Answer positions and option lengths are balanced, so the right answer can't be guessed from its letter or its length.
 
-📥 **[Download the PDF](./Claude%20Certified%20Developer%20-%20Foundations%20Study%20Guide%20%28CCDV-F%29.pdf)**
+📥 **[Download the PDF](./Claude%20Certified%20Developer%20-%20Foundations%20Study%20Guide%20%28CCDV-F%29.pdf)** · 🌐 [Guide page on antoniomiglio.com](https://antoniomiglio.com/en/certificazioni/ccdv-f/)
 
 ---
 
